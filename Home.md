@@ -5,5 +5,8 @@
 ```swift
 if let engine = Erik.sharedInstance.layoutEngine as? WebKitLayoutEngine {
     let webView: WKWebView = engine.webView
-    ... (add WKUserScript, add WKScriptMessageHandler, install a WKNavigationDelegate,...)
+    // add WKUserScript
+    // add WKScriptMessageHandler
+    // set a WKNavigationDelegate
+}
 ```
